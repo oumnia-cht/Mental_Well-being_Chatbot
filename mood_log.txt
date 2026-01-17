@@ -64,3 +64,6 @@ Why is social connection important for mental health? -> Strong relationships pr
 😞 Sad
 😊 Happy
 😞 Sad
+😊 Happy
+😊 Happy
+😞 Sad

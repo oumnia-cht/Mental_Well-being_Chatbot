@@ -81,7 +81,7 @@
 # if st.sidebar.button("Log Mood"):
 #     with open("mood_log.txt", "a", encoding="utf-8") as file:
 
-    
+
 #         file.write(mood + "\n")
 #     st.sidebar.success("✅ Mood logged!")
 
@@ -94,8 +94,6 @@
 # ]
 # st.sidebar.subheader("🌟 Daily Motivation")
 # st.sidebar.write(random.choice(quotes))
-
-
 
 
 # # Example Usage
@@ -113,14 +111,10 @@
 # st.sidebar.write("🌍 [Find a helpline near you](https://findahelpline.com)")
 
 
-
-
-
 import streamlit as st
 import requests
 import time
 import random
-
 
 # Load external CSS file
 with open("style.css") as css_file:
@@ -128,7 +122,7 @@ with open("style.css") as css_file:
 
 # HEADER
 st.markdown("<div class='header'>", unsafe_allow_html=True)
-st.markdown("<h1 id='s1'> Mental Well-being Chatbot🗣️✨</h1>", unsafe_allow_html=True)
+st.markdown("<h1 id='s1'> Mental Well-being Chatbot✨</h1>", unsafe_allow_html=True)
 st.markdown("<p> I'm here to listen. How are you feeling today?</p>", unsafe_allow_html=True)
 st.markdown("</div>", unsafe_allow_html=True)
 
@@ -176,7 +170,8 @@ st.sidebar.title(" Self-Care Tools 🌟💖")
 
 # 🎧 Guided Meditation
 if st.sidebar.button("🎧 Guided Meditation"):
-    st.sidebar.markdown("[🎧 Click here for Guided Meditation](https://www.youtube.com/watch?v=your_video_id)", unsafe_allow_html=True)
+    st.sidebar.markdown("[🎧 Click here for Guided Meditation](https://www.youtube.com/watch?v=your_video_id)",
+                        unsafe_allow_html=True)
 
 # 📝 Daily Journal
 st.sidebar.subheader("📝 Daily Journal")
@@ -211,12 +206,3 @@ st.sidebar.write(random.choice(quotes))
 if st.sidebar.button("🫁 Breathing Exercise"):
     st.sidebar.write("🫁 Inhale for 4 seconds... Hold for 4 seconds... Exhale for 4 seconds...")
     st.sidebar.image("niece-cute.gif")  # Replace with a real breathing GIF
-
-# 📞 Crisis Helplines
-st.sidebar.subheader("📞 Emergency Helplines")
-st.sidebar.write("💙 Need urgent help? Call a professional now.")
-st.sidebar.write("📞 *Mental Health Helpline*: 1800-599-0019")
-st.sidebar.write("🌍 [Find a helpline near you](https://findahelpline.com)")
-if __name__ == "__main__":
-    app.run(host="0.0.0.0", port=5000)
-

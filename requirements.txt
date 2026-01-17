@@ -1,7 +1,12 @@
 Flask==2.2.2
 Flask-Cors==3.0.10
-protobuf==3.19.1  # Use the latest version available
+
 pydantic==1.9.0  # Use the latest version available
 tqdm==4.62.3  # Use the latest version available
-typing-extensions==3.10.0.2  # Use the latest version available
-requests==2.26.0  # If you are using requests for HTTP calls
+
+
+streamlit==1.52.2
+protobuf==4.25.3
+requests==2.31.0
+typing-extensions==4.9.0
+# other dependencies...
